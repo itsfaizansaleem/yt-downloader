@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: yt-full-downloader
+    env: docker
+    plan: free
+    healthCheckPath: /health
+    dockerfilePath: ./cloud/Dockerfile
+    dockerContext: ./cloud
